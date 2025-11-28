@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Branching and Merge Conflict Resolution</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 40px;
+        }
+        h2 {
+            font-size: 22px;
+        }
+        ul {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Question 2 – Feature Branching and Merge Conflict Resolution</h2>
+    <p>You are adding two new features: <strong>“Course Registration”</strong> and <strong>“Event Calendar.”</strong></p>
+
+    <ul>
+        <li>Create two separate branches (<em>feature-course</em> and <em>feature-event</em>) and implement each feature in its respective branch.</li>
+        <li>Merge both branches into the main branch.</li>
+        <li>Resolve any merge conflicts that occur and make a final commit.</li>
+    </ul>
+
+</body>
+</html>
